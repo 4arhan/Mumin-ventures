@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mumin Ventures — A waqf for mosques, starting in Australia</title>
+<meta name="description" content="Mumin Ventures is a waqf that equips registered mosques with grants guidance, blood donation campaigns, free software and business support for the poor and needy. Starting in Australia, expanding worldwide.">
+<style>
+  :root {
+    --bg: #0f1f1a;
+    --bg-2: #142a23;
+    --card: #1a3329;
+    --ink: #eef5f1;
+    --muted: #a9bfb5;
+    --accent: #c9a24a;
+    --accent-2: #e2c37a;
+    --line: rgba(255,255,255,0.08);
+    --max: 1080px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.6;
+  }
+  a { color: var(--accent-2); }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+  header {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(15,31,26,0.9);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--line);
+  }
+  nav { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .brand { font-weight: 700; letter-spacing: 0.04em; text-decoration: none; color: var(--ink); font-size: 1.1rem; }
+  .brand span { color: var(--accent); }
+  nav ul { list-style: none; display: flex; gap: 22px; margin: 0; padding: 0; }
+  nav ul a { color: var(--muted); text-decoration: none; font-size: 0.95rem; }
+  nav ul a:hover { color: var(--ink); }
+
+  .hero { padding: 96px 0 72px; text-align: center; background:
+    radial-gradient(ellipse at top, rgba(201,162,74,0.12), transparent 60%); }
+  .eyebrow { color: var(--accent); text-transform: uppercase; letter-spacing: 0.18em; font-size: 0.8rem; margin: 0 0 16px; }
+  h1 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.15; margin: 0 0 20px; font-weight: 700; }
+  .lead { font-size: 1.2rem; color: var(--muted); max-width: 720px; margin: 0 auto 32px; }
+  .cta { display: inline-block; background: var(--accent); color: #1a1a1a; padding: 14px 28px; border-radius: 6px; text-decoration: none; font-weight: 700; }
+  .cta.secondary { background: transparent; color: var(--ink); border: 1px solid var(--line); margin-left: 12px; }
+
+  section { padding: 72px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 1.9rem; margin: 0 0 12px; }
+  .sub { color: var(--muted); max-width: 680px; margin: 0 0 40px; }
+
+  .grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 24px; }
+  .card h3 { margin: 0 0 10px; font-size: 1.15rem; }
+  .card p { margin: 0; color: var(--muted); font-size: 0.97rem; }
+  .card .num { color: var(--accent); font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; display: block; margin-bottom: 10px; }
+
+  .tools { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+  .tool { display: flex; gap: 16px; align-items: flex-start; background: var(--bg-2); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; }
+  .tool .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); margin-top: 9px; flex: none; }
+  .tool h3 { margin: 0 0 4px; font-size: 1.05rem; }
+  .tool p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+
+  .phases { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  .phase { padding: 24px; border-left: 3px solid var(--accent); background: var(--bg-2); border-radius: 0 10px 10px 0; }
+  .phase strong { display: block; color: var(--accent-2); margin-bottom: 6px; }
+  .phase p { margin: 0; color: var(--muted); }
+
+  .invite { background: var(--bg-2); text-align: center; }
+  .invite ol { text-align: left; max-width: 620px; margin: 24px auto 32px; color: var(--muted); padding-left: 22px; }
+  .invite li { margin-bottom: 10px; }
+
+  footer { padding: 32px 0 48px; color: var(--muted); font-size: 0.9rem; border-top: 1px solid var(--line); }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+
+  @media (max-width: 640px) {
+    nav ul { display: none; }
+    .cta.secondary { margin-left: 0; margin-top: 12px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#top">Mumin <span>Ventures</span></a>
+      <ul>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#software">Software</a></li>
+        <li><a href="#rollout">Rollout</a></li>
+        <li><a href="#join">Join</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="hero">
+    <div class="wrap">
+      <p class="eyebrow">A waqf for mosques</p>
+      <h1>An open invitation to registered mosques around the world</h1>
+      <p class="lead">
+        Mumin Ventures is a waqf dedicated to equipping mosques and Islamic institutes with
+        the training, tools and software they need to serve their communities.
+        We are starting in Australia and expanding as mosques join.
+      </p>
+      <a class="cta" href="#join">Register your mosque's interest</a>
+      <a class="cta secondary" href="#programs">See what we offer</a>
+    </div>
+  </div>
+
+  <section id="programs">
+    <div class="wrap">
+      <h2>What we offer</h2>
+      <p class="sub">Four programs, each designed to be picked up by a mosque committee and run with volunteers.</p>
+      <div class="grid">
+        <div class="card">
+          <span class="num">01</span>
+          <h3>Grants for community schools</h3>
+          <p>Guidance on finding, applying for and acquitting government and philanthropic grants for weekend schools, tutoring and youth education.</p>
+        </div>
+        <div class="card">
+          <span class="num">02</span>
+          <h3>Blood donation campaigns</h3>
+          <p>A ready-to-run kit for hosting or joining blood drives with the national blood service, including volunteer roles and community messaging.</p>
+        </div>
+        <div class="card">
+          <span class="num">03</span>
+          <h3>Software built for the ummah</h3>
+          <p>Free tools for prayer times, Ramadan programs, Fajr accountability, event management, expense tracking and janaza announcements.</p>
+        </div>
+        <div class="card">
+          <span class="num">04</span>
+          <h3>Business support for the poor and needy</h3>
+          <p>Mentoring, tooling and seed support to help families in hardship start and establish sustainable small businesses.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="software">
+    <div class="wrap">
+      <h2>Software</h2>
+      <p class="sub">Built and maintained by Mumin Ventures. Offered free to every participating mosque.</p>
+      <div class="tools">
+        <div class="tool"><div class="dot"></div><div><h3><a href="https://miqah.app">miqah.app</a></h3><p>Prayer times and mosque discovery. Claim your listing and publish iqamah times.</p></div></div>
+        <div class="tool"><div class="dot"></div><div><h3><a href="https://ramadanstrivers.com">ramadanstrivers.com</a></h3><p>Ramadan goal-setting and community challenges for your congregation.</p></div></div>
+        <div class="tool"><div class="dot"></div><div><h3><a href="https://rijalalfajr.com">rijalalfajr.com</a></h3><p>Fajr attendance and brotherhood accountability.</p></div></div>
+        <div class="tool"><div class="dot"></div><div><h3>Mosque Event Manager</h3><p>Plan events, manage registrations and volunteers, publish to your channels.</p></div></div>
+        <div class="tool"><div class="dot"></div><div><h3>Expense Tracker</h3><p>Transparent bookkeeping for committees, with reports the congregation can read.</p></div></div>
+        <div class="tool"><div class="dot"></div><div><h3>Janaza Announcement Program</h3><p>Publish a janaza notice once and reach the community by SMS, WhatsApp, email and web within minutes.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="rollout">
+    <div class="wrap">
+      <h2>Rollout</h2>
+      <p class="sub">We grow with the mosques that join us.</p>
+      <div class="phases">
+        <div class="phase"><strong>Phase 1 · Australia</strong><p>Onboard founding mosques, launch grants guidance and blood drives, and roll out the core software.</p></div>
+        <div class="phase"><strong>Phase 2 · New countries</strong><p>Expand through partner mosques, localising grants guidance and blood service partnerships.</p></div>
+        <div class="phase"><strong>Phase 3 · Worldwide</strong><p>Open the full toolset and playbooks to any registered mosque.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" class="invite">
+    <div class="wrap">
+      <h2>Join as a founding mosque</h2>
+      <p class="sub" style="margin-left:auto;margin-right:auto;">If your mosque is recognised or registered with the relevant authority, we would love to work with you.</p>
+      <ol>
+        <li>Register your interest and tell us who the point of contact is.</li>
+        <li>We confirm your registration status and speak with a committee member.</li>
+        <li>Choose the programs you want. We help you set up and share the playbooks.</li>
+      </ol>
+      <!-- TODO: replace with the live registration form or email once finalised -->
+      <a class="cta" href="https://github.com/4arhan/Mumin-ventures/issues/new?title=Mosque%3A%20%3Cname%3E%2C%20%3Ccity%3E%2C%20%3Ccountry%3E">Register your interest</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© Mumin Ventures. A waqf for mosques.</div>
+    <div><a href="https://github.com/4arhan/Mumin-ventures">GitHub</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
