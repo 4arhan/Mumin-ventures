@@ -3,13 +3,14 @@
 **An open invitation to registered mosques around the world, and a waqf dedicated to equipping them.**
 
 Mumin Ventures is a waqf (Islamic endowment) that helps mosques and Islamic institutes
-serve their communities better. We provide training, tools, software and consultancy so a
-mosque can run community schools, mobilise blood donation campaigns, manage events and
-finances, announce janaza prayers quickly, and support members in starting businesses
-that lift up the poor and needy.
+serve their communities better. We provide tools, software and consultancy so a mosque
+can run community schools, mobilise blood donation campaigns, manage events and finances,
+announce janaza prayers quickly, and support members in starting businesses that lift up
+the poor and needy.
 
-Underneath all of it is one long-term aim: **a sustainable model that moves mosques off
-dependence on donations**, so they can plan for decades rather than for the next appeal.
+Underneath all of it is one long-term aim: **guiding mosques towards building a
+sustainable model** that moves them off dependence on donations, so they can plan for
+decades rather than for the next appeal.
 
 We are starting in **Australia** and expanding to other countries as mosques join.
 
