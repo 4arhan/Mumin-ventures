@@ -76,9 +76,21 @@ donations for growth, not survival.
 ## Repository layout
 
 ```
-site/        Static invitation landing page (no build step; deploy anywhere)
+site/        The website as plain static files (deploy anywhere, no build step on the host)
+src/         Page content (src/pages) and the shared header, footer and icons (src/partials)
+build.py     Assembles src/ into site/*.html
 docs/        Program descriptions, onboarding and roadmap
 ```
+
+The site has seven pages: Home, About, Programs, Software, Beyond donations,
+Consultancy and Join. To change a page, edit its file in `src/pages`, then run:
+
+```bash
+python3 build.py
+```
+
+Styles live in `site/css/site.css` and scripts in `site/js/site.js`. Commit the
+regenerated files in `site/` along with your change.
 
 ## Get involved
 

@@ -4,497 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mumin Ventures — A waqf for mosques, starting in Australia</title>
-<meta name="claude:search" content="Landing page for Mumin Ventures, a waqf that invites registered mosques to join. It presents six programs: grants guidance for community schools, blood donation campaigns, free software and websites for mosques and Muslims, business support for the poor and needy, consultancy for not-for-profits and places of worship, and a sustainable model beyond donations. Light mint and deep teal corporate style with lime and orange accents, stock photos of mosques and community, a software list, income streams, rollout phases, FAQ and a register-your-interest call to action.">
+<meta name="claude:search" content="Home page of Mumin Ventures, a waqf that invites registered mosques to join. It presents six programs: grants guidance for community schools, blood donation campaigns, free software and websites for mosques and Muslims, business support for the poor and needy, consultancy for not-for-profits and places of worship, and a sustainable model beyond donations. Light mint and deep teal site with lime and orange accents and stock photos, linking to inside pages for About, Programs, Software, Beyond donations, Consultancy and Join.">
 <meta name="description" content="Mumin Ventures is a waqf that equips registered mosques with grants guidance, blood donation campaigns, free software, consultancy, business support for the poor and needy, and a sustainable model beyond donations. Starting in Australia, expanding worldwide.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --dark: #063232;
-    --dark-2: #0a3c3c;
-    --teal: #114f4f;
-    --teal-2: #17504f;
-    --body: #5a7779;
-    --soft: #90b4b6;
-    --mint: #ecf8f8;
-    --lime: #c2df93;
-    --orange: #e3572b;
-    --amber: #ff9d10;
-    --line: rgba(6,50,50,.12);
-    --line-d: rgba(255,255,255,.14);
-    --gutter: 24px;
-    --display: "Plus Jakarta Sans", Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
-    color-scheme: light;
-    /* layout: full-bleed bands alternating white, mint and deep teal; one bold display face, photos carry the warmth */
-  }
-  *, *::before, *::after { box-sizing: border-box; }
-  html { scroll-behavior: smooth; scroll-padding-top: 90px; }
-  body { margin: 0; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 16px; line-height: 1.625; color: var(--body); background: #fff; -webkit-font-smoothing: antialiased; overflow-x: clip; }
-  img { display: block; max-width: 100%; height: auto; }
-  a { color: inherit; text-decoration: none; }
-  button { font: inherit; cursor: pointer; }
-  h1, h2, h3, h4, p, ul, ol, blockquote { margin: 0; }
-  ul, ol { padding: 0; list-style: none; }
-  h1, h2, h3, h4 { color: var(--dark); font-family: var(--display); text-wrap: balance; }
-  .brand, .stat .n, .rating .n, .work .no, .about-media .card .n, .streams-media .float .n, .steps .num { font-family: var(--display); }
-  h1 { font-size: clamp(2.3rem, 5.2vw, 4.25rem); font-weight: 800; line-height: 1.06; letter-spacing: -.02em; word-spacing: .06em; }
-  h2 { font-size: clamp(1.75rem, 3.3vw, 2.75rem); font-weight: 400; line-height: 1.15; letter-spacing: -.012em; word-spacing: .1em; }
-  h2 b { font-weight: 800; }
-  h3 { font-size: clamp(1.25rem, 2vw, 1.75rem); font-weight: 700; line-height: 1.2; letter-spacing: -.01em; word-spacing: .06em; }
-  h4 { font-size: clamp(1.15rem, 1.6vw, 1.4rem); font-weight: 700; line-height: 1.3; letter-spacing: -.008em; word-spacing: .06em; }
-  .container { width: min(1320px, 100% - (var(--gutter) * 2)); margin-inline: auto; }
-  section { padding: clamp(64px, 9vw, 120px) 0; position: relative; }
-  .bg-mint { background: var(--mint); }
-  .bg-dark { background: var(--dark); color: var(--soft); }
-  .bg-dark h2, .bg-dark h3, .bg-dark h4 { color: #fff; }
-  :focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
-
-  /* sub-title label */
-  .sub { display: flex; align-items: center; gap: 10px; font-weight: 500; text-transform: uppercase; color: var(--orange); margin-bottom: 14px; }
-  .sub i { width: 36px; height: 36px; border-radius: 50%; background: var(--orange); color: #fff; display: grid; place-items: center; flex: none; }
-  .sub svg { width: 15px; height: 15px; }
-  .bg-dark .sub { color: var(--lime); }
-  .center { text-align: center; }
-  .center .sub { justify-content: center; }
-  .sub.ink { color: var(--dark); }
-
-  /* buttons */
-  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 14px 38px; border-radius: 40px; border: 0; font-weight: 500; line-height: 1.3; color: #fff; background: var(--dark); transition: background .25s, color .25s, transform .25s; text-align: center; }
-  .btn svg { width: 18px; height: 18px; flex: none; transition: transform .25s; }
-  .btn:hover { background: var(--orange); color: #fff; }
-  .btn:hover svg { transform: translateX(4px); }
-  .btn.lime { background: var(--lime); color: var(--dark); }
-  .btn.lime:hover { background: var(--dark); color: #fff; }
-  .btn.teal { background: var(--teal); }
-  .btn.teal:hover { background: var(--lime); color: var(--dark); }
-  .btn.white { background: #fff; color: var(--dark); }
-  .btn.white:hover { background: var(--dark); color: #fff; }
-  .link { display: inline-flex; align-items: center; gap: 8px; font-weight: 500; color: var(--dark); }
-  .link svg { width: 16px; height: 16px; transition: transform .25s; }
-  .link:hover { color: var(--orange); }
-  .link:hover svg { transform: translateX(4px); }
-
-  .head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px 40px; flex-wrap: wrap; margin-bottom: clamp(36px, 5vw, 64px); }
-  .head > div { max-width: 640px; }
-  .head p { margin-top: 16px; }
-
-  /* reveal */
-  @keyframes rise { from { opacity: 0; transform: translateY(26px); } }
-  @keyframes word { from { opacity: .1; } }
-  .js .reveal.in { animation: rise .7s ease backwards; animation-delay: var(--d, 0s); }
-  .js [data-split].in .w { animation: word .5s ease backwards; animation-delay: calc(var(--i) * 45ms); }
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    .js .reveal.in, .js [data-split].in .w { animation: none; }
-    .badge svg { animation: none !important; }
-  }
-
-  /* header */
-  .hdr { position: fixed; inset: 0 0 auto 0; z-index: 50; transition: background .3s, box-shadow .3s; }
-  .hdr .container { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 84px; transition: height .3s; }
-  .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.4rem; letter-spacing: -.02em; color: var(--dark); white-space: nowrap; }
-  .brand svg { width: 34px; height: 34px; flex: none; }
-  .nav { display: flex; align-items: center; gap: clamp(20px, 2.4vw, 40px); }
-  .nav a { font-weight: 500; color: var(--dark); padding: 8px 0; position: relative; white-space: nowrap; }
-  .nav a::after { content: ""; position: absolute; left: 0; right: 100%; bottom: 2px; height: 2px; background: var(--orange); transition: right .25s; }
-  .nav a:hover::after { right: 0; }
-  .hdr .btn { min-height: 50px; padding: 12px 30px; background: var(--dark); color: #fff; }
-  .hdr .btn:hover { background: var(--orange); color: #fff; }
-  .burger { display: none; width: 50px; height: 50px; border-radius: 50%; border: 1.5px solid var(--dark); background: rgba(255,255,255,.7); align-items: center; justify-content: center; flex: none; padding: 0; }
-  .burger span, .burger span::before, .burger span::after { display: block; width: 18px; height: 2px; background: var(--dark); border-radius: 2px; position: relative; }
-  .burger span::before, .burger span::after { content: ""; position: absolute; left: 0; }
-  .burger span::before { top: -6px; } .burger span::after { top: 6px; }
-  .hdr.scrolled { background: rgba(6,50,50,.86); backdrop-filter: blur(14px); box-shadow: 0 10px 30px rgba(6,50,50,.18); }
-  .hdr.scrolled .container { height: 72px; }
-  .hdr.scrolled .brand, .hdr.scrolled .nav a { color: #fff; }
-  .hdr.scrolled .btn { background: var(--lime); color: var(--dark); }
-  .hdr.scrolled .btn:hover { background: #fff; }
-  .hdr.scrolled .burger { background: #fff; border-color: #fff; }
-
-  /* drawer */
-  .drawer { position: fixed; inset: 0; z-index: 60; visibility: hidden; }
-  .drawer .scrim { position: absolute; inset: 0; background: rgba(6,50,50,.55); opacity: 0; transition: opacity .3s; }
-  .drawer .panel { position: absolute; top: 0; right: 0; bottom: 0; width: min(340px, 88vw); background: var(--dark); color: #fff; padding: 26px 28px 32px; transform: translateX(100%); transition: transform .35s ease; display: flex; flex-direction: column; overflow-y: auto; }
-  .drawer.open { visibility: visible; }
-  .drawer.open .scrim { opacity: 1; }
-  .drawer.open .panel { transform: none; }
-  .drawer .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 28px; }
-  .drawer .brand { color: #fff; font-size: 1.2rem; }
-  .drawer .x { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line-d); background: transparent; color: #fff; font-size: 1.4rem; line-height: 1; }
-  .drawer nav a { display: flex; justify-content: space-between; align-items: center; padding: 16px 0; border-bottom: 1px solid var(--line-d); font-weight: 500; font-size: 1.05rem; }
-  .drawer nav a svg { width: 16px; height: 16px; color: var(--lime); }
-  .drawer .btn { margin-top: 28px; }
-  .drawer small { margin-top: auto; padding-top: 28px; color: var(--soft); }
-
-  /* hero */
-  .hero { position: relative; overflow: hidden; padding: 0;
-    background:
-      radial-gradient(48% 55% at 50% 30%, rgba(178,240,120,.5), transparent 70%),
-      radial-gradient(40% 60% at 96% 20%, rgba(96,170,180,.55), transparent 70%),
-      radial-gradient(60% 70% at 0% 100%, rgba(255,255,255,.9), transparent 70%),
-      linear-gradient(120deg, #e6fbfb 0%, #c9f1f2 45%, #a9dfe2 100%); }
-  .hero .photo { position: absolute; top: 0; right: 0; bottom: 0; width: 54%; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 46%); mask-image: linear-gradient(90deg, transparent 0, #000 46%); }
-  .hero .photo img { width: 100%; height: 100%; object-fit: cover; object-position: 60% 55%; }
-  .hero .container { position: relative; padding: clamp(150px, 15vw, 200px) 0 clamp(90px, 9vw, 130px); }
-  .hero-copy { max-width: min(720px, 100% - 350px); }
-  .eyebrow { display: inline-flex; align-items: center; gap: 10px; padding: 7px 18px 7px 8px; border-radius: 40px; background: rgba(255,255,255,.72); border: 1px solid #fff; color: var(--dark); font-weight: 500; font-size: .95rem; line-height: 1.3; margin-bottom: 26px; }
-  .eyebrow i { width: 28px; height: 28px; border-radius: 50%; background: var(--orange); color: #fff; display: grid; place-items: center; flex: none; }
-  .eyebrow svg { width: 12px; height: 12px; }
-  .hero h1 { margin-bottom: 28px; }
-  .hero h1 .hl { background: linear-gradient(transparent 62%, var(--lime) 62%, var(--lime) 94%, transparent 94%); -webkit-box-decoration-break: clone; box-decoration-break: clone; padding: 0 .1em; margin: 0 -.1em; }
-  .hero-lead { max-width: 540px; color: var(--dark); font-size: 1.125rem; line-height: 1.6; margin-bottom: 36px; }
-  .hero-actions { display: flex; gap: 14px 26px; align-items: center; flex-wrap: wrap; }
-  .hero-card { position: absolute; right: 0; bottom: clamp(60px, 7vw, 100px); width: 310px; padding: 8px 26px; border-radius: 20px; background: rgba(255,255,255,.86); border: 1px solid #fff; -webkit-backdrop-filter: blur(18px) saturate(1.3); backdrop-filter: blur(18px) saturate(1.3); box-shadow: 0 30px 70px rgba(6,50,50,.22); color: var(--dark); }
-  .hero-card div { display: flex; align-items: center; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); }
-  .hero-card div:last-child { border-bottom: 0; }
-  .hero-card b { font-family: var(--display); font-size: 2.3rem; font-weight: 800; line-height: 1; letter-spacing: -.04em; min-width: 62px; }
-  .hero-card span { font-weight: 500; line-height: 1.35; }
-
-  /* programs */
-  .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
-  .svc { display: flex; flex-direction: column; background: var(--mint); border-radius: 20px; overflow: hidden; transition: transform .35s ease, box-shadow .35s ease; }
-  .svc:hover { transform: translateY(-6px); box-shadow: 0 30px 60px rgba(6,50,50,.13); }
-  .svc .media { aspect-ratio: 16/10; overflow: hidden; }
-  .svc .media img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
-  .svc:hover .media img { transform: scale(1.06); }
-  .svc .body { display: flex; flex-direction: column; flex: 1; padding: 0 28px 30px; }
-  .svc .ic { position: relative; width: 64px; height: 64px; border-radius: 18px; background: var(--dark); color: var(--lime); display: grid; place-items: center; margin: -32px 0 20px; box-shadow: 0 0 0 6px var(--mint); transition: background .3s, color .3s; }
-  .svc:hover .ic { background: var(--orange); color: #fff; }
-  .svc .ic svg { width: 30px; height: 30px; }
-  .svc h4 { margin-bottom: 10px; }
-  .svc p { margin-bottom: 20px; }
-  .svc .link { margin-top: auto; }
-
-  /* about */
-  .about .container { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); align-items: center; }
-  .about-media { position: relative; min-height: 600px; }
-  .about-media .main { position: absolute; top: 0; left: calc((100vw - min(1320px, 100vw - (var(--gutter) * 2))) / -2); right: 30%; height: 340px; border-radius: 0 14px 14px 0; overflow: hidden; }
-  .about-media .main img { width: 100%; height: 100%; object-fit: cover; }
-  .about-media .dots { position: absolute; right: 6%; top: 34px; width: 126px; height: 196px; background-image: radial-gradient(var(--orange) 1.5px, transparent 1.6px); background-size: 14px 14px; }
-  .about-media .quarter { position: absolute; left: 22%; top: 300px; width: 200px; height: 200px; border-radius: 0 0 0 200px; background: var(--orange); }
-  .about-media .card { position: absolute; right: 2%; bottom: 0; width: min(300px, 52%); background: var(--teal-2); color: #fff; border-radius: 12px; padding: 28px 24px 0; text-align: center; overflow: hidden; }
-  .about-media .card small { display: block; font-size: .875rem; }
-  .about-media .card .n { font-size: 3rem; font-weight: 600; color: var(--lime); line-height: 1.15; letter-spacing: -.03em; display: inline-flex; align-items: center; gap: 10px; }
-  .about-media .card .n i { width: 36px; height: 36px; border-radius: 50%; background: var(--lime); color: var(--teal-2); display: grid; place-items: center; }
-  .about-media .card .n svg { width: 18px; height: 18px; }
-  .about-media .card .arch { margin: 18px -24px 0; padding-top: 26px; background: radial-gradient(120% 100% at 50% 100%, rgba(255,255,255,.12) 0 60%, transparent 61%); }
-  .about-media .card .arch img { width: 78%; margin: 0 auto; aspect-ratio: 26/26; object-fit: cover; object-position: 50% 20%; border-radius: 200px 200px 0 0; }
-  .about-media .mini { position: absolute; left: 0; bottom: 36px; background: #fff; border-radius: 10px; padding: 18px 26px 18px 18px; display: flex; align-items: center; gap: 14px; box-shadow: 0 20px 50px rgba(6,50,50,.1); }
-  .about-media .mini i { width: 60px; height: 60px; border-radius: 50%; background: var(--lime); color: var(--dark); display: grid; place-items: center; flex: none; }
-  .about-media .mini svg { width: 28px; height: 28px; }
-  .about-media .mini strong { display: block; color: var(--dark); font-size: 1.2rem; font-weight: 600; line-height: 1.3; }
-  .about-copy > p { margin: 22px 0 34px; max-width: 560px; }
-  .feat { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 28px; padding-bottom: 32px; margin-bottom: 30px; border-bottom: 1px solid var(--line); }
-  .feat div { display: flex; align-items: center; gap: 18px; color: var(--dark); font-weight: 500; font-size: 1.1rem; line-height: 1.4; }
-  .feat i { width: 60px; height: 60px; border-radius: 50%; background: #fff; color: var(--dark); display: grid; place-items: center; flex: none; }
-  .feat svg { width: 26px; height: 26px; }
-  .checks { display: grid; gap: 10px; margin-bottom: 36px; }
-  .checks li { display: flex; gap: 10px; align-items: flex-start; color: var(--dark); }
-  .checks i { width: 18px; height: 18px; border-radius: 50%; background: var(--orange); color: #fff; display: grid; place-items: center; flex: none; margin-top: 4px; }
-  .checks svg { width: 10px; height: 10px; }
-
-  /* software rows */
-  .rows { border-top: 1px solid var(--line-d); }
-  .row { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr) 40px; gap: 20px 40px; align-items: center; padding: 38px clamp(0px, 3vw, 40px); border-bottom: 1px solid var(--line-d); transition: background .3s; }
-  .row:hover { background: rgba(255,255,255,.04); }
-  .row .name { display: flex; align-items: center; gap: 20px; min-width: 0; }
-  .row .name i { width: 70px; height: 70px; border-radius: 50%; background: var(--teal); color: var(--lime); display: grid; place-items: center; flex: none; transition: background .3s, color .3s; }
-  .row:hover .name i { background: var(--lime); color: var(--dark); }
-  .row .name svg { width: 32px; height: 32px; }
-  .row h3 { color: #fff; overflow-wrap: anywhere; }
-  .row .name small { display: block; margin-top: 6px; color: var(--lime); font-size: .875rem; }
-  .row .go { width: 34px; height: 34px; border-radius: 50%; border: 1px solid rgba(255,255,255,.6); color: #fff; display: grid; place-items: center; justify-self: end; transition: background .3s, color .3s, border-color .3s; }
-  .row .go svg { width: 14px; height: 14px; }
-  .row:hover .go { background: var(--orange); border-color: var(--orange); }
-
-  /* lime band */
-  .band { padding: 62px 0; background:
-      linear-gradient(115deg, transparent 0 28%, rgba(255,255,255,.16) 28% 29%, transparent 29% 62%, rgba(255,255,255,.14) 62% 80%, transparent 80%),
-      linear-gradient(70deg, transparent 0 55%, rgba(255,255,255,.12) 55% 72%, transparent 72%),
-      var(--lime); }
-  .band .container { display: flex; justify-content: space-between; align-items: center; gap: 28px; flex-wrap: wrap; }
-  .band .t { display: flex; align-items: center; gap: 20px; }
-  .band .t i { width: 50px; height: 50px; border-radius: 50%; background: var(--dark); color: #fff; display: grid; place-items: center; flex: none; }
-  .band .t svg { width: 20px; height: 20px; }
-  .band .t p { color: var(--dark); font-size: clamp(1.25rem, 2.2vw, 1.75rem); font-weight: 500; line-height: 1.3; letter-spacing: -.01em; max-width: 620px; }
-
-  /* beyond */
-  .beyond .container { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 40px clamp(32px, 6vw, 90px); align-items: start; }
-  .beyond .img { border-radius: 20px; overflow: hidden; aspect-ratio: 700/470; }
-  .beyond .img img { width: 100%; height: 100%; object-fit: cover; }
-  .stat { background: var(--mint); border-radius: 10px; padding: 30px clamp(22px, 3vw, 42px); display: flex; align-items: center; gap: 24px; color: var(--dark); font-weight: 500; font-size: 1.1rem; line-height: 1.5; }
-  .stat .n { font-size: clamp(3.4rem, 6vw, 5rem); font-weight: 600; line-height: 1; letter-spacing: -.04em; white-space: nowrap; }
-  .stat .n sup { font-size: .45em; vertical-align: top; position: relative; top: .1em; }
-  .steps { position: relative; padding-top: 6px; }
-  .steps::before { content: ""; position: absolute; left: 24px; top: 30px; bottom: 60px; width: 1px; background: var(--line); }
-  .steps li { position: relative; display: grid; grid-template-columns: 50px minmax(0, 1fr); gap: 12px; padding-bottom: 34px; }
-  .steps li:last-child { padding-bottom: 0; }
-  .steps .num { width: 50px; height: 50px; border-radius: 50%; background: #fff; border: 1px solid var(--line); display: grid; place-items: center; font-weight: 500; color: var(--body); transition: background .3s, color .3s, border-color .3s; }
-  .steps li:first-child .num, .steps li:hover .num { background: var(--orange); border-color: var(--orange); color: #fff; }
-  .steps h4 { line-height: 1.25; margin-bottom: 6px; }
-
-  /* rollout */
-  .works { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-radius: 20px; overflow: hidden; }
-  .work { position: relative; min-height: clamp(420px, 52vw, 720px); display: flex; flex-direction: column; justify-content: space-between; padding: clamp(24px, 3vw, 44px); color: #fff; overflow: hidden; border-right: 1px solid rgba(255,255,255,.55); }
-  .work:last-child { border-right: 0; }
-  .work img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .8s ease; }
-  .work:hover img { transform: scale(1.06); }
-  .work::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(180deg, rgba(6,50,50,.6) 0, rgba(6,50,50,0) 24%, rgba(6,50,50,0) 38%, rgba(6,50,50,.9) 66%, #052a2a 100%); }
-  .work > :not(img) { position: relative; z-index: 2; }
-  .work .no { font-size: 1.75rem; font-weight: 500; line-height: 1; text-shadow: 0 2px 14px rgba(3,25,25,.55); }
-  .work .tag { display: inline-block; padding: 4px 16px; border-radius: 30px; border: 1px solid rgba(255,255,255,.5); background: rgba(6,50,50,.55); font-size: .75rem; font-weight: 500; text-transform: uppercase; margin-bottom: 14px; }
-  .work h3 { color: #fff; font-size: clamp(1.5rem, 2.4vw, 2rem); margin-bottom: 10px; }
-  .work p { color: rgba(255,255,255,.88); max-width: 340px; }
-  .work .ar { display: block; width: 26px; height: 26px; color: var(--lime); margin-top: 16px; }
-
-  /* income streams */
-  .streams .container { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px clamp(32px, 5vw, 70px); align-items: center; }
-  .bars { margin-top: clamp(32px, 5vw, 60px); }
-  .bar { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 26px 30px 34px; border-radius: 10px; color: var(--dark); font-size: 1.1rem; margin-top: -14px; position: relative; }
-  .bar:first-child { margin-top: 0; }
-  .bar b { font-weight: 500; font-size: 1.25rem; white-space: nowrap; }
-  .bar.b1 { background: var(--mint); width: 100%; }
-  .bar.b2 { background: var(--dark); color: #fff; width: 90%; }
-  .bar.b3 { background: var(--orange); color: #fff; width: 80%; }
-  .bar.b4 { background: var(--lime); width: 70%; }
-  .bar.b5 { background: var(--teal); color: #fff; width: 60%; padding-bottom: 26px; }
-  .streams-media { position: relative; min-height: 560px; }
-  .streams-media .gridlines { position: absolute; inset: 0 22% 30% 4%; background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px); background-size: 50px 50px; -webkit-mask-image: radial-gradient(closest-side, #000 60%, transparent); mask-image: radial-gradient(closest-side, #000 60%, transparent); }
-  .streams-media .ph { position: absolute; left: 8%; right: 20%; top: 0; bottom: 0; border-radius: 300px 300px 14px 14px; overflow: hidden; }
-  .streams-media .ph img { width: 100%; height: 100%; object-fit: cover; }
-  .streams-media .float { position: absolute; right: 0; top: 34%; width: min(300px, 62%); padding: 30px; border-radius: 12px; border: 1.5px solid #fff; background: linear-gradient(135deg, rgba(255,255,255,.92), rgba(255,255,255,.6)); backdrop-filter: blur(12px); box-shadow: 0 24px 60px rgba(6,50,50,.12); color: var(--dark); }
-  .streams-media .float .top { display: flex; align-items: center; gap: 16px; margin-bottom: 14px; }
-  .streams-media .float .ics { display: flex; }
-  .streams-media .float .ics i { width: 48px; height: 48px; border-radius: 50%; border: 3px solid #fff; display: grid; place-items: center; margin-left: -14px; color: var(--dark); }
-  .streams-media .float .ics i:first-child { margin-left: 0; background: var(--lime); }
-  .streams-media .float .ics i:nth-child(2) { background: var(--mint); }
-  .streams-media .float .ics i:nth-child(3) { background: var(--orange); color: #fff; }
-  .streams-media .float .ics svg { width: 20px; height: 20px; }
-  .streams-media .float .n { font-size: 2rem; font-weight: 500; line-height: 1; white-space: nowrap; }
-  .streams-media .float p { color: var(--dark); font-weight: 500; font-size: 1.1rem; line-height: 1.5; display: flex; gap: 14px; }
-  .streams-media .float p svg { width: 40px; height: 16px; color: var(--orange); flex: none; margin-top: 6px; }
-
-  /* who we serve */
-  .people { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
-  .person { position: relative; border-radius: 12px; overflow: hidden; aspect-ratio: 334/400; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; text-align: center; padding: 0 18px 36px; color: #fff; }
-  .person img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .7s ease; }
-  .person:hover img { transform: scale(1.06); }
-  .person::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(180deg, transparent 38%, rgba(6,50,50,.82) 74%, var(--dark) 100%); }
-  .person > :not(img) { position: relative; z-index: 2; }
-  .person h4 { color: #fff; margin-bottom: 12px; }
-  .person span { display: inline-block; padding: 4px 20px; border-radius: 30px; background: rgba(255,255,255,.2); backdrop-filter: blur(4px); font-size: .95rem; }
-
-  /* faq */
-  .faq .container { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px clamp(32px, 6vw, 90px); align-items: center; }
-  .faq { overflow: clip; }
-  .faq h2 { margin-bottom: 40px; }
-  details { border: 1px solid rgba(6,50,50,.08); border-radius: 4px; background: var(--mint); margin-bottom: 20px; }
-  details[open] { background: #fff; box-shadow: 0 20px 50px rgba(6,50,50,.07); }
-  summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 22px 30px; color: var(--dark); font-weight: 500; font-size: 1.125rem; line-height: 1.4; border-radius: 4px 4px 0 0; }
-  summary::-webkit-details-marker { display: none; }
-  summary::after { content: "+"; width: 20px; height: 20px; border-radius: 50%; border: 1px solid currentColor; display: grid; place-items: center; font-size: 15px; line-height: 1; flex: none; font-weight: 400; }
-  details[open] summary { background: var(--dark); color: #fff; }
-  details[open] summary::after { content: "–"; }
-  details .a { padding: 28px 30px 32px; }
-  .faq-media { position: relative; min-height: 640px; }
-  .faq-media .dots { position: absolute; left: 4%; top: 0; width: 126px; height: 168px; background-image: radial-gradient(var(--orange) 1.5px, transparent 1.6px); background-size: 14px 14px; }
-  .faq-media .ph { position: absolute; top: 16px; right: 0; bottom: 0; left: 18%; border-radius: 14px; overflow: hidden; }
-  .faq-media .ph img { width: 100%; height: 100%; object-fit: cover; }
-  .faq-media .lime { position: absolute; left: 0; top: 30%; width: min(310px, 56%); background: var(--lime); border: 10px solid #fff; border-left-width: 0; border-radius: 0 12px 12px 0; padding: 38px 30px; color: var(--dark); overflow: hidden; }
-  .faq-media .lime::before { content: ""; position: absolute; right: -70px; top: -70px; width: 180px; height: 180px; border-radius: 50%; border: 38px solid rgba(6,50,50,.07); }
-  .faq-media .lime i { position: relative; width: 70px; height: 70px; border-radius: 10px; background: var(--dark); color: var(--lime); display: grid; place-items: center; margin-bottom: 30px; }
-  .faq-media .lime i svg { width: 30px; height: 30px; }
-  .faq-media .lime h4 { position: relative; font-weight: 500; font-size: 1.25rem; margin-bottom: 20px; }
-  .faq-media .lime .link { position: relative; }
-  .badge { position: absolute; right: 10px; bottom: 9%; overflow: hidden; width: 170px; height: 170px; border-radius: 50%; background: var(--mint); display: grid; place-items: center; }
-  .badge svg.ring { position: absolute; inset: 0; width: 100%; height: 100%; animation: spin 22s linear infinite; }
-  .badge svg.ring text { font-size: 12.5px; font-weight: 600; letter-spacing: .14em; fill: var(--dark); text-transform: uppercase; }
-  .badge svg.c { width: 40px; height: 40px; color: var(--orange); }
-  @keyframes spin { to { transform: rotate(360deg); } }
-
-  /* principles */
-  .rating { display: flex; align-items: center; gap: 16px; padding: 16px 26px; border: 1px solid var(--line-d); border-radius: 16px; }
-  .rating .n { font-size: 2.6rem; font-weight: 800; color: var(--lime); line-height: 1; letter-spacing: -.04em; }
-  .rating p { color: #fff; font-weight: 500; line-height: 1.4; }
-  .rating p span { display: block; color: var(--soft); font-weight: 400; font-size: .95rem; }
-  .pcards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
-  .pcard { display: flex; flex-direction: column; background: rgba(255,255,255,.045); border: 1px solid var(--line-d); border-radius: 20px; padding: 30px 28px; transition: background .3s, transform .3s, border-color .3s; }
-  .pcard:hover { background: var(--teal-2); border-color: transparent; transform: translateY(-4px); }
-  .pcard i { width: 56px; height: 56px; border-radius: 16px; background: var(--lime); color: var(--dark); display: grid; place-items: center; margin-bottom: 26px; }
-  .pcard i svg { width: 26px; height: 26px; }
-  .pcard h4 { margin-bottom: 10px; }
-  .pcard p { margin-bottom: 24px; }
-  .pcard small { margin-top: auto; padding-top: 18px; border-top: 1px solid var(--line-d); color: var(--lime); font-size: .9rem; font-weight: 500; }
-
-  /* photo band */
-  .photo-band { position: relative; padding: 0; min-height: clamp(340px, 38vw, 480px); display: grid; place-items: center; text-align: center; overflow: hidden; }
-  .photo-band img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-  .photo-band::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,50,50,.25), rgba(6,50,50,.6)); }
-  .photo-band .container { position: relative; z-index: 1; padding: 60px 0; }
-  .photo-band blockquote { color: #fff; font-size: clamp(1.35rem, 3vw, 2.4rem); font-weight: 400; line-height: 1.3; max-width: 880px; margin: 0 auto; }
-  .photo-band blockquote b { font-weight: 700; }
-  .photo-band cite { display: inline-block; margin-top: 22px; padding: 6px 20px; border-radius: 30px; background: rgba(255,255,255,.2); backdrop-filter: blur(6px); color: #fff; font-style: normal; font-size: .95rem; }
-
-  /* resources */
-  .posts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
-  .post { background: #fff; border-radius: 10px; padding: 20px 20px 34px; display: flex; flex-direction: column; transition: transform .3s, box-shadow .3s; }
-  .post:hover { transform: translateY(-6px); box-shadow: 0 24px 50px rgba(6,50,50,.08); }
-  .post .im { position: relative; border-radius: 10px; overflow: hidden; aspect-ratio: 16/10; }
-  .post .im img { width: 100%; height: 100%; object-fit: cover; }
-  .post .im span { position: absolute; left: 20px; bottom: 20px; padding: 4px 16px; border-radius: 30px; background: var(--dark); color: #fff; font-size: .875rem; font-weight: 500; }
-  .post .meta { display: flex; align-items: center; gap: 10px; margin: 24px 15px 0; padding-bottom: 20px; border-bottom: 1px solid var(--line); }
-  .post .meta i { width: 36px; height: 36px; border-radius: 50%; background: var(--lime); color: var(--dark); display: grid; place-items: center; }
-  .post .meta svg { width: 16px; height: 16px; }
-  .post .meta b { color: var(--dark); font-weight: 500; }
-  .post h4 { margin: 20px 15px 12px; line-height: 1.4; }
-  .post p { margin: 0 15px 20px; }
-  .post .link { margin: auto 15px 0; }
-  .help { display: flex; justify-content: center; gap: 18px 48px; flex-wrap: wrap; margin-top: clamp(48px, 7vw, 90px); color: var(--dark); font-size: clamp(1rem, 1.6vw, 1.25rem); }
-  .help span { display: inline-flex; align-items: center; gap: 12px; flex-wrap: wrap; }
-  .help svg { width: 22px; height: 22px; }
-  .help a { border-bottom: 2px solid var(--dark); font-weight: 500; }
-  .help a:hover { color: var(--orange); border-color: var(--orange); }
-
-  /* strip + footer */
-  .strip-wrap { background: linear-gradient(180deg, var(--mint) 50%, var(--dark) 50%); }
-  .strip { position: relative; overflow: hidden; background: var(--orange); border-radius: 10px; padding: clamp(32px, 4vw, 50px) clamp(24px, 4.5vw, 60px); display: flex; justify-content: space-between; align-items: center; gap: 24px 40px; flex-wrap: wrap; color: #fff; }
-  .strip::before, .strip::after { content: ""; position: absolute; width: 250px; height: 250px; border-radius: 50%; border: 50px solid rgba(255,255,255,.1); pointer-events: none; }
-  .strip::before { left: -130px; top: -150px; } .strip::after { right: -110px; bottom: -150px; }
-  .strip h3 { color: #fff; font-weight: 600; position: relative; max-width: 560px; }
-  .strip .r { position: relative; display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
-  .strip .r i { width: 80px; height: 80px; border-radius: 50%; background: #fff; color: var(--orange); display: grid; place-items: center; flex: none; }
-  .strip .r svg { width: 30px; height: 30px; }
-  .strip .r small { display: block; font-size: 1rem; margin-bottom: 8px; }
-  footer { background: var(--dark); color: var(--soft); }
-  .foot { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.1fr); }
-  .foot > div { padding: clamp(48px, 7vw, 110px) 0 clamp(40px, 6vw, 90px) clamp(20px, 3.4vw, 48px); }
-  .foot > div:first-child { padding-left: 0; padding-right: clamp(20px, 4vw, 60px); border-right: 1px solid var(--line-d); }
-  .foot .brand { color: #fff; margin-bottom: 18px; }
-  .foot p { max-width: 340px; }
-  .foot h4 { color: #fff; font-weight: 500; margin-bottom: 24px; }
-  .foot ul { display: grid; gap: 10px; }
-  .foot ul a { transition: color .2s, padding .2s; }
-  .foot ul a:hover { color: var(--lime); padding-left: 6px; }
-  .gh { display: inline-flex; align-items: center; gap: 8px; margin-top: clamp(24px, 3vw, 40px); padding-bottom: 4px; border-bottom: 1px solid var(--line-d); color: #fff; font-weight: 500; }
-  .gh svg { width: 14px; height: 14px; color: var(--lime); }
-  .gh:hover { color: var(--lime); border-color: var(--lime); }
-  .foot-bottom { border-top: 1px solid var(--line-d); }
-  .foot-bottom .container { display: flex; justify-content: space-between; gap: 10px 24px; flex-wrap: wrap; padding: 24px 0; font-size: .95rem; }
-  .foot-bottom a { color: var(--lime); }
-  .totop { position: fixed; right: 20px; bottom: 20px; z-index: 40; width: 50px; height: 50px; border-radius: 50%; border: 3px solid #fff; background: var(--orange); color: #fff; display: grid; place-items: center; box-shadow: 0 10px 30px rgba(6,50,50,.25); opacity: 0; pointer-events: none; transform: translateY(12px); transition: opacity .3s, transform .3s; }
-  .totop.show { opacity: 1; pointer-events: auto; transform: none; }
-  .totop svg { width: 18px; height: 18px; transform: rotate(-90deg); }
-
-  /* ---------- responsive ---------- */
-  @media (max-width: 1199px) {
-    .nav, .hdr .cta { display: none; }
-    .burger { display: inline-flex; }
-    .people { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .pcards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .foot { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-    .foot > div:first-child { grid-column: 1 / -1; border-right: 0; border-bottom: 1px solid var(--line-d); padding-bottom: 40px; }
-    .foot > div:first-child p { max-width: 520px; }
-    .foot > div:not(:first-child) { padding-top: 40px; }
-    .foot > div:nth-child(2) { padding-left: 0; }
-  }
-  @media (max-width: 991px) {
-    .hero { display: flex; flex-direction: column; align-items: stretch; }
-    .hero .container { order: 1; padding: 130px 0 40px; }
-    .hero-copy { max-width: 720px; }
-    .hero .photo { order: 2; position: relative; width: 100%; height: clamp(260px, 52vw, 440px); -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 36%); mask-image: linear-gradient(180deg, transparent 0, #000 36%); }
-    .hero-card { position: static; width: auto; max-width: 640px; margin-top: 40px; padding: 6px 4px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); box-shadow: 0 20px 50px rgba(6,50,50,.12); }
-    .hero-card div { flex-direction: column; align-items: flex-start; gap: 8px; padding: 16px 18px; border-bottom: 0; border-right: 1px solid var(--line); }
-    .hero-card div:last-child { border-right: 0; }
-    .hero-card b { min-width: 0; }
-    .grid-3, .posts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .about .container, .beyond .container, .streams .container, .faq .container { grid-template-columns: 1fr; }
-    .about-media { min-height: 0; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 20px; align-items: end; }
-    .about-media .main { position: relative; left: auto; right: auto; height: auto; aspect-ratio: 4/3; border-radius: 14px; align-self: start; }
-    .about-media .card { position: relative; right: auto; width: auto; }
-    .about-media .dots, .about-media .quarter { display: none; }
-    .about-media .mini { position: relative; left: auto; bottom: auto; grid-column: 1; grid-row: 1; align-self: end; margin: 0 0 -1px 0; justify-self: start; transform: translateY(40%); z-index: 2; margin-left: 16px; }
-    .about-media .main { grid-column: 1; grid-row: 1; }
-    .about-media .card { grid-column: 2; grid-row: 1; }
-    .about-copy { padding-top: 40px; }
-    .beyond .b-head { order: 1; } .beyond .stat { order: 2; } .beyond .img { order: 3; } .beyond .steps { order: 4; }
-    .works { grid-template-columns: 1fr; }
-    .work { min-height: 380px; border-right: 0; border-bottom: 1px solid rgba(255,255,255,.55); }
-    .work:last-child { border-bottom: 0; }
-    .streams-media { min-height: 520px; max-width: 560px; }
-    .faq-media { min-height: 560px; max-width: 620px; }
-    .row { grid-template-columns: minmax(0, 1fr) 40px; }
-    .row p { grid-column: 1 / -1; grid-row: 2; }
-  }
-  @media (min-width: 641px) and (max-width: 991px) {
-    .post:last-child:nth-child(odd) { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 14px; align-content: start; padding-bottom: 20px; }
-    .post:last-child:nth-child(odd) .im { grid-row: 1 / span 5; aspect-ratio: auto; height: 100%; min-height: 230px; }
-    .post:last-child:nth-child(odd) .meta { margin-top: 10px; }
-    .post:last-child:nth-child(odd) .link { margin-top: 0; margin-bottom: 14px; }
-  }
-  @media (max-width: 640px) {
-    :root { --gutter: 20px; }
-    .hdr .container { height: 72px; }
-    .brand { font-size: 1.2rem; }
-    .brand svg { width: 30px; height: 30px; }
-    .hero .container { padding-top: 108px; }
-    .hero-lead { font-size: 1.05rem; }
-    .hero-actions .btn { width: 100%; }
-    .hero-card div { padding: 14px 12px; }
-    .hero-card b { font-size: 1.8rem; }
-    .hero-card span { font-size: .85rem; }
-    .eyebrow { font-size: .85rem; }
-    .btn { padding: 14px 28px; }
-    .head .btn { width: 100%; }
-    .grid-3, .posts { grid-template-columns: 1fr; }
-    .svc .body { padding: 0 22px 26px; }
-    .about-media { grid-template-columns: 1fr; }
-    .about-media .card { grid-column: 1; grid-row: 2; max-width: 320px; margin-top: 44px; justify-self: center; width: 100%; }
-    .feat { grid-template-columns: 1fr; }
-    .row { padding: 28px 0; }
-    .row .name i { width: 58px; height: 58px; }
-    .row .name svg { width: 26px; height: 26px; }
-    .row h3 { font-size: 1.12rem; }
-    .row .name { gap: 14px; }
-    .band .btn, .strip .btn { width: 100%; }
-    .stat { flex-direction: column; align-items: flex-start; gap: 12px; }
-    .bar { padding: 20px 20px 30px; font-size: 1rem; }
-    .bar b { font-size: 1.05rem; }
-    .bar.b2 { width: 96%; } .bar.b3 { width: 92%; } .bar.b4 { width: 88%; } .bar.b5 { width: 84%; padding-bottom: 20px; }
-    .streams-media { min-height: 440px; }
-    .streams-media .ph { left: 0; right: 14%; }
-    .streams-media .float { padding: 20px; width: min(270px, 84%); top: auto; bottom: 22px; }
-    .streams-media .float .ics i { width: 40px; height: 40px; }
-    .streams-media .float p { font-size: 1rem; }
-    .people { gap: 12px; }
-    .person { aspect-ratio: 3/4; padding: 0 8px 16px; }
-    .person h4 { font-size: 1rem; line-height: 1.25; margin-bottom: 8px; }
-    .person span { font-size: .75rem; padding: 3px 10px; }
-    summary { padding: 18px 20px; font-size: 1.05rem; }
-    details .a { padding: 20px 20px 24px; }
-    .faq-media { min-height: 0; }
-    .faq-media .dots { display: none; }
-    .faq-media .ph { position: relative; inset: auto; height: 340px; }
-    .faq-media .lime { position: relative; top: auto; left: auto; width: calc(100% - 32px); margin: -70px 16px 0; border-left-width: 10px; border-radius: 12px; }
-    .badge { right: 8px; bottom: auto; top: 16px; width: 120px; height: 120px; }
-    .badge svg.c { width: 28px; height: 28px; }
-    .pcards { grid-template-columns: 1fr; gap: 14px; }
-    .pcard { display: grid; grid-template-columns: 48px minmax(0, 1fr); column-gap: 16px; padding: 22px 20px; }
-    .pcard i { grid-row: 1 / span 3; width: 48px; height: 48px; border-radius: 14px; margin: 0; }
-    .pcard i svg { width: 22px; height: 22px; }
-    .pcard p { margin-bottom: 14px; }
-    .pcard small { padding-top: 12px; }
-    .rating { width: 100%; }
-    .strip .r { width: 100%; }
-    .strip .r i { display: none; }
-    .strip .r > div { flex: 1 1 100%; min-width: 0; }
-    .foot { grid-template-columns: 1fr 1fr; }
-    .foot > div:nth-child(4) { grid-column: 1 / -1; padding-left: 0; padding-top: 0; }
-    .foot > div:nth-child(2), .foot > div:nth-child(3) { padding-bottom: 36px; }
-    .totop { right: 14px; bottom: 14px; }
-  }
-</style>
+<link rel="stylesheet" href="css/site.css">
 </head>
 <body>
 
@@ -536,19 +53,18 @@
 <!-- HEADER -->
 <header class="hdr" id="hdr">
   <div class="container">
-    <a class="brand" href="#top" aria-label="Mumin Ventures home">
+    <a class="brand" href="index.html" aria-label="Mumin Ventures home">
       <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#e3572b"/><path d="M26 11a10 10 0 1 0 0 18 8 8 0 0 1 0-18z" fill="#fff"/><circle cx="27.500" cy="20" r="2.400" fill="#fff"/></svg>
       Mumin Ventures
     </a>
     <nav class="nav" aria-label="Primary">
-      <a href="#programs">Programs</a>
-      <a href="#about">About</a>
-      <a href="#software">Software</a>
-      <a href="#beyond">Beyond donations</a>
-      <a href="#rollout">Rollout</a>
-      <a href="#faq">FAQ</a>
+      <a href="about.html" data-nav="about">About</a>
+      <a href="programs.html" data-nav="programs">Programs</a>
+      <a href="software.html" data-nav="software">Software</a>
+      <a href="beyond-donations.html" data-nav="beyond">Beyond donations</a>
+      <a href="consultancy.html" data-nav="consultancy">Consultancy</a>
     </nav>
-    <a class="btn cta" href="#join">Register interest <svg><use href="#i-arrow"/></svg></a>
+    <a class="btn cta" href="join.html">Register interest <svg><use href="#i-arrow"/></svg></a>
     <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span></button>
   </div>
 </header>
@@ -557,22 +73,22 @@
   <div class="scrim" data-close></div>
   <div class="panel" role="dialog" aria-label="Menu">
     <div class="top">
-      <a class="brand" href="#top" data-close>
+      <a class="brand" href="index.html">
         <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#e3572b"/><path d="M26 11a10 10 0 1 0 0 18 8 8 0 0 1 0-18z" fill="#fff"/><circle cx="27.500" cy="20" r="2.400" fill="#fff"/></svg>
         Mumin Ventures
       </a>
       <button class="x" data-close aria-label="Close menu">×</button>
     </div>
     <nav aria-label="Mobile">
-      <a href="#programs" data-close>Programs <svg><use href="#i-arrow"/></svg></a>
-      <a href="#about" data-close>About <svg><use href="#i-arrow"/></svg></a>
-      <a href="#software" data-close>Software <svg><use href="#i-arrow"/></svg></a>
-      <a href="#beyond" data-close>Beyond donations <svg><use href="#i-arrow"/></svg></a>
-      <a href="#rollout" data-close>Rollout <svg><use href="#i-arrow"/></svg></a>
-      <a href="#serve" data-close>Who we serve <svg><use href="#i-arrow"/></svg></a>
-      <a href="#faq" data-close>FAQ <svg><use href="#i-arrow"/></svg></a>
+      <a href="index.html" data-nav="home" aria-current="page">Home <svg><use href="#i-arrow"/></svg></a>
+      <a href="about.html" data-nav="about">About <svg><use href="#i-arrow"/></svg></a>
+      <a href="programs.html" data-nav="programs">Programs <svg><use href="#i-arrow"/></svg></a>
+      <a href="software.html" data-nav="software">Software <svg><use href="#i-arrow"/></svg></a>
+      <a href="beyond-donations.html" data-nav="beyond">Beyond donations <svg><use href="#i-arrow"/></svg></a>
+      <a href="consultancy.html" data-nav="consultancy">Consultancy <svg><use href="#i-arrow"/></svg></a>
+      <a href="join.html" data-nav="join">Join <svg><use href="#i-arrow"/></svg></a>
     </nav>
-    <a class="btn lime" href="#join" data-close>Register interest <svg><use href="#i-arrow"/></svg></a>
+    <a class="btn lime" href="join.html#register">Register interest <svg><use href="#i-arrow"/></svg></a>
     <small>A waqf for mosques. Starting in Australia.</small>
   </div>
 </div>
@@ -588,7 +104,7 @@
         <h1>Equipping mosques to serve, and to <span class="hl">stand on their own</span></h1>
         <p class="hero-lead">We give mosques and Islamic institutes the tools, software and consultancy they need, and guide them towards a sustainable model beyond donations.</p>
         <div class="hero-actions">
-          <a class="btn" href="#join">Register Your Mosque <svg><use href="#i-arrow"/></svg></a>
+          <a class="btn" href="join.html">Register Your Mosque <svg><use href="#i-arrow"/></svg></a>
           <a class="link" href="#programs">See the six programs <svg><use href="#i-arrow"/></svg></a>
         </div>
       </div>
@@ -608,32 +124,32 @@
           <div class="sub reveal"><i><svg><use href="#i-ast"/></svg></i> Our programs</div>
           <h2 data-split>Six ways we <b>strengthen</b> a mosque and its community</h2>
         </div>
-        <a class="btn reveal" href="#join">Join as a Founding Mosque <svg><use href="#i-arrow"/></svg></a>
+        <a class="btn reveal" href="join.html">Join as a Founding Mosque <svg><use href="#i-arrow"/></svg></a>
       </div>
       <div class="grid-3">
         <article class="svc reveal">
-          <div class="media"><img src="images/p-grants.jpg" alt="Children reading at desks in a classroom" loading="lazy" width="880" height="620"></div>
-          <div class="body"><span class="ic"><svg><use href="#i-cap"/></svg></span><h4>Grants for Community Schools</h4><p>Guidance on finding, applying for and acquitting grants for weekend schools, tutoring and youth education.</p><a class="link" href="https://github.com/4arhan/Mumin-ventures/blob/claude/practical-hypatia-b0pwii/docs/programs.md">Learn More <svg><use href="#i-arrow"/></svg></a></div>
+          <div class="media"><img src="images/p-grants.jpg" alt="Students reading the Quran together at a table" loading="lazy" width="880" height="620"></div>
+          <div class="body"><span class="ic"><svg><use href="#i-cap"/></svg></span><h4>Grants for Community Schools</h4><p>Guidance on finding, applying for and acquitting grants for weekend schools, tutoring and youth education.</p><a class="link" href="programs.html#grants">Learn More <svg><use href="#i-arrow"/></svg></a></div>
         </article>
         <article class="svc reveal" style="--d:.1s">
           <div class="media"><img src="images/p-blood.jpg" alt="A donor's arm during a blood donation" loading="lazy" width="880" height="620"></div>
-          <div class="body"><span class="ic"><svg><use href="#i-drop"/></svg></span><h4>Blood Donation Campaigns</h4><p>A ready-to-run kit for hosting blood drives with the national blood service, with volunteer roles and messaging.</p><a class="link" href="https://github.com/4arhan/Mumin-ventures/blob/claude/practical-hypatia-b0pwii/docs/programs.md">Learn More <svg><use href="#i-arrow"/></svg></a></div>
+          <div class="body"><span class="ic"><svg><use href="#i-drop"/></svg></span><h4>Blood Donation Campaigns</h4><p>A ready-to-run kit for hosting blood drives with the national blood service, with volunteer roles and messaging.</p><a class="link" href="programs.html#blood">Learn More <svg><use href="#i-arrow"/></svg></a></div>
         </article>
         <article class="svc reveal" style="--d:.2s">
           <div class="media"><img src="images/p-software.jpg" alt="A man reading on his phone inside a mosque" loading="lazy" width="880" height="620"></div>
-          <div class="body"><span class="ic"><svg><use href="#i-phone"/></svg></span><h4>Software for Mosques and Muslims</h4><p>Free tools for prayer times, Ramadan, Fajr, learning, events, expenses and janaza announcements.</p><a class="link" href="#software">See the Tools <svg><use href="#i-arrow"/></svg></a></div>
+          <div class="body"><span class="ic"><svg><use href="#i-phone"/></svg></span><h4>Software for Mosques and Muslims</h4><p>Free tools for prayer times, Ramadan, Fajr, learning, events, expenses and janaza announcements.</p><a class="link" href="software.html">See the Tools <svg><use href="#i-arrow"/></svg></a></div>
         </article>
         <article class="svc reveal">
           <div class="media"><img src="images/p-business.jpg" alt="Two men working together at a laptop" loading="lazy" width="880" height="620"></div>
-          <div class="body"><span class="ic"><svg><use href="#i-brief"/></svg></span><h4>Business Support for the Poor and Needy</h4><p>Mentoring, tooling and seed support to help families in hardship start and establish small businesses.</p><a class="link" href="https://github.com/4arhan/Mumin-ventures/blob/claude/practical-hypatia-b0pwii/docs/programs.md">Learn More <svg><use href="#i-arrow"/></svg></a></div>
+          <div class="body"><span class="ic"><svg><use href="#i-brief"/></svg></span><h4>Business Support for the Poor and Needy</h4><p>Mentoring, tooling and seed support to help families in hardship start and establish small businesses.</p><a class="link" href="programs.html#business">Learn More <svg><use href="#i-arrow"/></svg></a></div>
         </article>
         <article class="svc reveal" style="--d:.1s">
           <div class="media"><img src="images/p-consultancy.jpg" alt="Women in hijab working together in an office" loading="lazy" width="880" height="620"></div>
-          <div class="body"><span class="ic"><svg><use href="#i-compass"/></svg></span><h4>Consultancy for NFPs and Places of Worship</h4><p>Advice on governance, compliance, finance, fundraising, digital systems and program design.</p><a class="link" href="https://github.com/4arhan/Mumin-ventures/blob/claude/practical-hypatia-b0pwii/docs/programs.md">Learn More <svg><use href="#i-arrow"/></svg></a></div>
+          <div class="body"><span class="ic"><svg><use href="#i-compass"/></svg></span><h4>Consultancy for NFPs and Places of Worship</h4><p>Advice on governance, compliance, finance, fundraising, digital systems and program design.</p><a class="link" href="consultancy.html">Learn More <svg><use href="#i-arrow"/></svg></a></div>
         </article>
         <article class="svc reveal" style="--d:.2s">
           <div class="media"><img src="images/p-sustainable.jpg" alt="Ornate wooden interior of a historic mosque" loading="lazy" width="880" height="620"></div>
-          <div class="body"><span class="ic"><svg><use href="#i-seed"/></svg></span><h4>A Sustainable Model Beyond Donations</h4><p>Waqf assets, rental income, social enterprises and reserves, so donations fund growth and not survival.</p><a class="link" href="#beyond">How It Works <svg><use href="#i-arrow"/></svg></a></div>
+          <div class="body"><span class="ic"><svg><use href="#i-seed"/></svg></span><h4>A Sustainable Model Beyond Donations</h4><p>Waqf assets, rental income, social enterprises and reserves, so donations fund growth and not survival.</p><a class="link" href="beyond-donations.html">How It Works <svg><use href="#i-arrow"/></svg></a></div>
         </article>
       </div>
     </div>
@@ -666,7 +182,7 @@
           <li><i><svg><use href="#i-check"/></svg></i>Islamic institutes, madrasahs and community schools are welcome</li>
           <li><i><svg><use href="#i-check"/></svg></i>Everything we learn with one mosque is shared with the next</li>
         </ul>
-        <a class="btn reveal" href="https://github.com/4arhan/Mumin-ventures/blob/claude/practical-hypatia-b0pwii/docs/onboarding.md">How Onboarding Works <svg><use href="#i-arrow"/></svg></a>
+        <a class="btn reveal" href="join.html">How Onboarding Works <svg><use href="#i-arrow"/></svg></a>
       </div>
     </div>
   </section>
@@ -679,7 +195,7 @@
           <div class="sub reveal"><i><svg><use href="#i-ast"/></svg></i> Our software</div>
           <h2 data-split>Every tool we build for mosques and Muslims <b>lives here</b></h2>
         </div>
-        <a class="btn teal reveal" href="#join">Get These for Your Mosque <svg><use href="#i-arrow"/></svg></a>
+        <a class="btn teal reveal" href="software.html">See Every Tool in Detail <svg><use href="#i-arrow"/></svg></a>
       </div>
       <div class="rows">
         <a class="row reveal" href="https://miqah.app">
@@ -702,17 +218,17 @@
           <p>An illustrated walkthrough of the journey after death, with quizzes, in five languages and usable offline.</p>
           <span class="go"><svg><use href="#i-arrow"/></svg></span>
         </a>
-        <a class="row reveal" href="#join">
+        <a class="row reveal" href="software.html#event-manager">
           <div class="name"><i><svg><use href="#i-cal"/></svg></i><div><h3>Mosque Event Manager</h3><small>Events, registrations and volunteers</small></div></div>
           <p>Plan events, manage registrations and volunteers, and publish to your mosque's channels.</p>
           <span class="go"><svg><use href="#i-arrow"/></svg></span>
         </a>
-        <a class="row reveal" href="#join">
+        <a class="row reveal" href="software.html#expense-tracker">
           <div class="name"><i><svg><use href="#i-receipt"/></svg></i><div><h3>Expense Tracker</h3><small>Transparent committee bookkeeping</small></div></div>
           <p>Income and expense tracking for committees, with reports the congregation can read.</p>
           <span class="go"><svg><use href="#i-arrow"/></svg></span>
         </a>
-        <a class="row reveal" href="#join">
+        <a class="row reveal" href="software.html#janaza">
           <div class="name"><i><svg><use href="#i-bell"/></svg></i><div><h3>Janaza Announcements</h3><small>Reach the community in minutes</small></div></div>
           <p>Publish a janaza notice once and reach the community by SMS, WhatsApp, email and web.</p>
           <span class="go"><svg><use href="#i-arrow"/></svg></span>
@@ -725,7 +241,7 @@
   <div class="band">
     <div class="container">
       <div class="t"><i><svg><use href="#i-check"/></svg></i><p>Guiding mosques towards a sustainable model beyond donations</p></div>
-      <a class="btn" href="#beyond">See How It Works <svg><use href="#i-arrow"/></svg></a>
+      <a class="btn" href="beyond-donations.html">See How It Works <svg><use href="#i-arrow"/></svg></a>
     </div>
   </div>
 
@@ -816,7 +332,7 @@
           <div class="sub reveal"><i><svg><use href="#i-ast"/></svg></i> Who we serve</div>
           <h2 data-split>Built for the people who <b>keep a mosque running</b></h2>
         </div>
-        <a class="btn reveal" href="#join">Register Interest <svg><use href="#i-arrow"/></svg></a>
+        <a class="btn reveal" href="join.html">Register Interest <svg><use href="#i-arrow"/></svg></a>
       </div>
       <div class="people">
         <article class="person reveal"><img src="images/w-mosques.jpg" alt="A congregation praying inside a mosque" loading="lazy" width="700" height="838"><h4>Registered Mosques</h4><span>Committees and imams</span></article>
@@ -858,7 +374,7 @@
         <div class="lime">
           <i><svg><use href="#i-users"/></svg></i>
           <h4>Join as a Founding Mosque and Shape the Programs</h4>
-          <a class="link" href="#join">Register interest <svg><use href="#i-arrow"/></svg></a>
+          <a class="link" href="join.html">Register interest <svg><use href="#i-arrow"/></svg></a>
         </div>
         <div class="badge" aria-hidden="true">
           <svg class="ring" viewBox="0 0 170 170"><defs><path id="circ" d="M85 85m-62 0a62 62 0 1 1 124 0a62 62 0 1 1-124 0"/></defs><text><textPath href="#circ">Mosques • Schools • Community • Waqf •</textPath></text></svg>
@@ -927,21 +443,21 @@
         <h2 data-split>Read how <b>it all works</b></h2>
       </div>
       <div class="posts">
-        <a class="post reveal" href="https://github.com/4arhan/Mumin-ventures/blob/claude/practical-hypatia-b0pwii/docs/onboarding.md">
+        <a class="post reveal" href="join.html">
           <div class="im"><img src="images/res-onboarding.jpg" alt="Arched courtyard of a mosque after rain" loading="lazy" width="800" height="500"><span>Guide</span></div>
           <div class="meta"><i><svg><use href="#i-doc"/></svg></i><span>For <b>mosque committees</b></span></div>
           <h4>Onboarding a mosque, step by step</h4>
           <p>The five steps from registering interest to quarterly check-ins.</p>
           <span class="link"><svg><use href="#i-arrow"/></svg> Continue Reading</span>
         </a>
-        <a class="post reveal" style="--d:.1s" href="https://github.com/4arhan/Mumin-ventures/blob/claude/practical-hypatia-b0pwii/docs/programs.md">
+        <a class="post reveal" style="--d:.1s" href="programs.html">
           <div class="im"><img src="images/res-programs.jpg" alt="Hands resting on an open Quran" loading="lazy" width="800" height="500"><span>Programs</span></div>
           <div class="meta"><i><svg><use href="#i-doc"/></svg></i><span>For <b>everyone</b></span></div>
           <h4>The six programs in detail</h4>
           <p>What each program provides and how a mosque puts it to use.</p>
           <span class="link"><svg><use href="#i-arrow"/></svg> Continue Reading</span>
         </a>
-        <a class="post reveal" style="--d:.2s" href="https://github.com/4arhan/Mumin-ventures/blob/claude/practical-hypatia-b0pwii/docs/roadmap.md">
+        <a class="post reveal" style="--d:.2s" href="about.html#rollout">
           <div class="im"><img src="images/res-roadmap.jpg" alt="Sydney Opera House and city skyline" loading="lazy" width="800" height="500"><span>Roadmap</span></div>
           <div class="meta"><i><svg><use href="#i-doc"/></svg></i><span>For <b>partners</b></span></div>
           <h4>From Australia to the world</h4>
@@ -950,7 +466,7 @@
         </a>
       </div>
       <div class="help reveal">
-        <span><svg><use href="#i-mail"/></svg> Looking for help? <a href="#join">Register your interest</a></span>
+        <span><svg><use href="#i-mail"/></svg> Looking for help? <a href="join.html#register">Register your interest</a></span>
         <span><svg><use href="#i-like"/></svg> Keep in touch <a href="https://github.com/4arhan/Mumin-ventures">Follow on GitHub</a></span>
       </div>
       <div style="height:clamp(48px,7vw,100px)"></div>
@@ -958,15 +474,15 @@
   </section>
 
   <!-- CONTACT STRIP -->
-  <div class="strip-wrap" id="join">
+  <div class="strip-wrap">
     <div class="container">
       <div class="strip">
         <h3>Ready to bring Mumin Ventures to your mosque?</h3>
         <div class="r">
           <i><svg><use href="#i-mail"/></svg></i>
           <div>
-            <small>Register your interest</small>
-            <a class="btn white" href="https://github.com/4arhan/Mumin-ventures/issues/new?title=Mosque%3A%20%3Cname%3E%2C%20%3Ccity%3E%2C%20%3Ccountry%3E">Open the Registration Form <svg><use href="#i-arrow"/></svg></a>
+            <small>It takes two minutes</small>
+            <a class="btn white" href="join.html#register">Register Your Mosque <svg><use href="#i-arrow"/></svg></a>
           </div>
         </div>
       </div>
@@ -978,7 +494,7 @@
 <footer>
   <div class="container foot">
     <div>
-      <a class="brand" href="#top">
+      <a class="brand" href="index.html">
         <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#e3572b"/><path d="M26 11a10 10 0 1 0 0 18 8 8 0 0 1 0-18z" fill="#fff"/><circle cx="27.500" cy="20" r="2.400" fill="#fff"/></svg>
         Mumin Ventures
       </a>
@@ -988,11 +504,11 @@
     <div>
       <h4>Programs</h4>
       <ul>
-        <li><a href="#programs">Grants for Schools</a></li>
-        <li><a href="#programs">Blood Donation</a></li>
-        <li><a href="#programs">Business Support</a></li>
-        <li><a href="#programs">Consultancy</a></li>
-        <li><a href="#beyond">Beyond Donations</a></li>
+        <li><a href="programs.html#grants">Grants for Schools</a></li>
+        <li><a href="programs.html#blood">Blood Donation</a></li>
+        <li><a href="programs.html#business">Business Support</a></li>
+        <li><a href="consultancy.html">Consultancy</a></li>
+        <li><a href="beyond-donations.html">Beyond Donations</a></li>
       </ul>
     </div>
     <div>
@@ -1002,16 +518,17 @@
         <li><a href="https://ramadanstrivers.com">ramadanstrivers.com</a></li>
         <li><a href="https://rijalalfajr.com">rijalalfajr.com</a></li>
         <li><a href="https://akhirah-inky.vercel.app">Akhirah</a></li>
-        <li><a href="#software">Mosque Tools</a></li>
+        <li><a href="software.html">All Tools</a></li>
       </ul>
     </div>
     <div>
       <h4>Get Involved</h4>
       <ul>
-        <li><a href="#join">Register Your Mosque</a></li>
-        <li><a href="https://github.com/4arhan/Mumin-ventures/blob/claude/practical-hypatia-b0pwii/docs/onboarding.md">Onboarding Guide</a></li>
-        <li><a href="https://github.com/4arhan/Mumin-ventures/blob/claude/practical-hypatia-b0pwii/docs/roadmap.md">Roadmap</a></li>
-        <li><a href="#faq">FAQ</a></li>
+        <li><a href="join.html#register">Register Your Mosque</a></li>
+        <li><a href="join.html">How Onboarding Works</a></li>
+        <li><a href="about.html">About the Waqf</a></li>
+        <li><a href="about.html#rollout">Roadmap</a></li>
+        <li><a href="join.html#faq">FAQ</a></li>
       </ul>
     </div>
   </div>
@@ -1025,65 +542,6 @@
 
 <a class="totop" id="totop" href="#top" aria-label="Back to top"><svg><use href="#i-arrow"/></svg></a>
 
-<script>
-(function () {
-  var hdr = document.getElementById('hdr'), totop = document.getElementById('totop');
-  function onScroll() {
-    var y = window.scrollY || document.documentElement.scrollTop;
-    hdr.classList.toggle('scrolled', y > 40);
-    totop.classList.toggle('show', y > 700);
-  }
-  addEventListener('scroll', onScroll, { passive: true }); onScroll();
-
-  var drawer = document.getElementById('drawer'), burger = document.getElementById('burger');
-  function setDrawer(open) {
-    drawer.classList.toggle('open', open);
-    drawer.setAttribute('aria-hidden', String(!open));
-    burger.setAttribute('aria-expanded', String(open));
-    document.body.style.overflow = open ? 'hidden' : '';
-  }
-  burger.addEventListener('click', function () { setDrawer(true); });
-  drawer.addEventListener('click', function (e) { if (e.target.closest('[data-close]')) setDrawer(false); });
-  addEventListener('keydown', function (e) { if (e.key === 'Escape') setDrawer(false); });
-  addEventListener('resize', function () { if (innerWidth > 1199) setDrawer(false); });
-
-  // split headings into words for the fade-in
-  document.querySelectorAll('[data-split]').forEach(function (el) {
-    var i = 0;
-    (function walk(node) {
-      Array.prototype.slice.call(node.childNodes).forEach(function (n) {
-        if (n.nodeType === 3) {
-          var frag = document.createDocumentFragment();
-          n.textContent.split(/(\s+)/).forEach(function (part) {
-            if (!part) return;
-            if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(' ')); return; }
-            var s = document.createElement('span'); s.className = 'w'; s.style.setProperty('--i', i++); s.textContent = part; frag.appendChild(s);
-          });
-          node.replaceChild(frag, n);
-        } else if (n.nodeType === 1) walk(n);
-      });
-    })(el);
-  });
-
-  function count(el) {
-    var to = +el.dataset.count, t0 = null;
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    function step(t) { if (!t0) t0 = t; var p = Math.min((t - t0) / 1200, 1); el.textContent = Math.round(to * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(step); }
-    el.textContent = '0'; requestAnimationFrame(step);
-  }
-
-  var targets = document.querySelectorAll('.reveal, [data-split], [data-count]');
-  if (!('IntersectionObserver' in window)) { targets.forEach(function (el) { el.classList.add('in'); }); return; }
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (en) {
-      if (!en.isIntersecting) return;
-      en.target.classList.add('in');
-      if (en.target.hasAttribute('data-count')) count(en.target);
-      io.unobserve(en.target);
-    });
-  }, { threshold: 0 });
-  targets.forEach(function (el) { io.observe(el); });
-})();
-</script>
+<script src="js/site.js"></script>
 </body>
 </html>
